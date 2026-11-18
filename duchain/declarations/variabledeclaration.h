@@ -53,7 +53,7 @@ public:
     bool isVariadic() const;
     void setVariadic(bool variadic);
 
-    uint additionalIdentity() const override;
+    KDevelop::HashValue additionalIdentity() const override;
     KDevelop::DeclarationId id(bool forceDirect = false) const override;
 
     enum {

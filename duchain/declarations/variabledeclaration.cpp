@@ -39,9 +39,9 @@ VariableDeclaration::~VariableDeclaration()
 {
 }
 
-uint VariableDeclaration::additionalIdentity() const
+KDevelop::HashValue VariableDeclaration::additionalIdentity() const
 {
-    return 2;
+    return KDevelop::HashValue(2);
 }
 
 KDevelop::DeclarationId VariableDeclaration::id(bool forceDirect) const
