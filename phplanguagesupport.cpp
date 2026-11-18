@@ -116,7 +116,7 @@ QPair<QString, Range> LanguageSupport::wordUnderCursor(const QUrl& url, const Cu
 
     QString line = doc->textDocument()->text(Range(lineNumber, 0, lineNumber, lineLength));
 
-    int startCol = position.column();
+    int startCol = std::min<int>(position.column(), line.size() - 1);
     for ( ; startCol >= 0; --startCol ) {
         if ( !line[startCol].isLetter() && line[startCol] != '_' ) {
             // don't include the wrong char
@@ -126,8 +126,8 @@ QPair<QString, Range> LanguageSupport::wordUnderCursor(const QUrl& url, const Cu
             break;
         }
     }
-    int endCol = position.column();
-    for ( ; endCol <= lineLength; ++endCol ) {
+    int endCol = std::max<int>(position.column(), 0);
+    for (; endCol < lineLength; ++endCol) {
         if ( !line[endCol].isLetter() && line[endCol] != '_' ) {
             break;
         }
