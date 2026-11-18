@@ -76,10 +76,11 @@ class CompletionCodeModelRepositoryItem {
     freeAppendedLists();
   }
 
-  unsigned int hash() const {
-    //We only compare the declaration. This allows us implementing a map, although the item-repository
-    //originally represents a set.
-    return file.index();
+  KDevelop::HashValue hash() const
+  {
+      //We only compare the declaration. This allows us implementing a map, although the item-repository
+      //originally represents a set.
+      return file.hash();
   }
 
   uint itemSize() const {
@@ -107,8 +108,9 @@ class CodeModelRequestItem {
     AverageSize = 30+8 //This should be the approximate average size of an Item
   };
 
-  unsigned int hash() const {
-    return m_item.hash();
+  KDevelop::HashValue hash() const
+  {
+      return m_item.hash();
   }
 
   uint itemSize() const {

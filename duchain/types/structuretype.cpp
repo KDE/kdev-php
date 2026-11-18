@@ -53,9 +53,9 @@ KDevelop::AbstractType* StructureType::clone() const
     return new StructureType(*this);
 }
 
-uint StructureType::hash() const
+HashValue StructureType::hash() const
 {
-    return 4 * KDevelop::StructureType::hash();
+    return KDevelop::StructureType::hash();
 }
 
 }

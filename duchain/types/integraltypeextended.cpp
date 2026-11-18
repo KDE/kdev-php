@@ -50,9 +50,9 @@ KDevelop::AbstractType* IntegralTypeExtended::clone() const
     return new IntegralTypeExtended(*this);
 }
 
-uint IntegralTypeExtended::hash() const
+KDevelop::HashValue IntegralTypeExtended::hash() const
 {
-    return 4 * KDevelop::IntegralType::hash();
+    return KDevelop::IntegralType::hash();
 }
 
 bool IntegralTypeExtended::equals(const KDevelop::AbstractType* rhs) const
