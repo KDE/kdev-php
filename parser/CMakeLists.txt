@@ -12,11 +12,12 @@ if (KDevelopPGQt_FOUND)
         NAMESPACE Php
         DEBUG_VISITOR
         TOKEN_TEXT
+        BEAUTIFUL_CODE
         "${CMAKE_CURRENT_SOURCE_DIR}/php.g"
         "${CMAKE_CURRENT_SOURCE_DIR}/phplexer.h"
     )
 else()
-    kdevpgqt_generate(parser_SRCS php NAMESPACE Php DEBUG_VISITOR TOKEN_TEXT
+    kdevpgqt_generate(parser_SRCS php NAMESPACE Php DEBUG_VISITOR TOKEN_TEXT BEAUTIFUL_CODE
         "${CMAKE_CURRENT_SOURCE_DIR}/php.g"
         "${CMAKE_CURRENT_SOURCE_DIR}/phplexer.h"
     )
