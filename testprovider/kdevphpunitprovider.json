@@ -75,6 +75,7 @@
         "Description[uk]": "Знаходить і запускає перевірки PHPUnit.",
         "Description[zh_CN]": "查找并运行 PHPUnit 测试",
         "Description[zh_TW]": "尋找並執行 PHPUnit 測試。",
+        "EnabledByDefault": true,
         "Icon": "application-x-php",
         "License": "GPL",
         "Name": "PHPUnit Integration",

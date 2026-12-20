@@ -37,6 +37,7 @@
         "Description[uk]": "Підтримка мови PHP",
         "Description[zh_CN]": "Php 语言支持",
         "Description[zh_TW]": "PHP 語言支援",
+        "EnabledByDefault": true,
         "Icon": "application-x-php",
         "Name": "PHP Language Support",
         "Name[ar]": "دعم لغة بي اتش بي",

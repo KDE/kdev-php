@@ -77,6 +77,7 @@
         "Description[uk]": "За допомогою цього додатка можна інтегрувати документацію PHP.net.",
         "Description[zh_CN]": "此插件集成了 PHP.net 的在线文档。",
         "Description[zh_TW]": "此外掛程式整合了 PHP.net 線上文件。",
+        "EnabledByDefault": true,
         "Icon": "application-x-php",
         "License": "GPL",
         "Name": "PHP Documentation",
